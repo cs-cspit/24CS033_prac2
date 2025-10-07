@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Student Portal - Index</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+    }
+
+    .header-flex {
+      height: 150px;
+      width: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background-color: rgb(49, 152, 231);
+      color: white;
+      font-size:20px;
+      padding:  20px;
+    }
+
+    .header-flex img {
+      height: 100px;
+      width: 100px;
+      border-radius: 10px;
+    }
+
+    .header-title {
+      flex: 1;
+      text-align: center;
+    }
+
+    .demo {
+      color: rgb(0, 0, 0);
+      position: fixed;
+      top: 10px;
+      right: 10px;
+      z-index: 2;
+      background-color: white;
+      padding: 3px 8px;
+      border-radius: 5px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    .navbar {
+      background-color: black;
+      padding: 10px 0;
+    }
+
+    .nav-links {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 10px;
+      padding: 0 10px;
+    }
+
+    .nav-links a {
+      padding: 12px 20px;
+      color: white;
+      font-weight: bold;
+      font-size: 18px;
+      text-decoration: none;
+      
+      transition: background 0.3s ease;
+      white-space: nowrap;
+    }
+
+    .nav-links a:hover,
+    .nav-links a:focus {
+      background-color: #a6e8e2;
+      color: black;
+    }
+
+    .nav-links a.active {
+      background-color: #a6e8e2;
+      color: black;
+    }
+
+    img[alt="logo"] {
+      display: block;
+      width: 100%;
+      height: 550px;
+    }
+
+    .grid-section {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 20px;
+      padding: 20px;
+      background-color: #f1f1f1;
+    }
+
+    .grid-box {
+      background-color: white;
+      padding: 15px;
+      border: 1px solid #ccc;
+      text-align: center;
+      box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    }
+
+    footer {
+      position: fixed;
+      bottom: 0;
+      width: 100%;
+      background: rgb(49, 152, 231);
+      text-align: center;
+      padding: 10px 0;
+    }
+
+    footer img {
+      max-width: 300px;
+      margin-bottom: 5px;
+    }
+
+    @media screen and (max-width: 768px) {
+      .nav-links a {
+        font-size: 16px;
+        padding: 10px 16px;
+      }
+
+      .header-title h1 {
+        font-size: 20px;
+      }
+    }
+
+    @media screen and (max-width: 480px) {
+      .header-title h1 {
+        font-size: 18px;
+        padding: 10px;
+      }
+
+      .header-flex img {
+        height: 70px;
+        width: 70px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <a href="homepage.html" class="demo">🏠 Home</a>
+
+  <!-- Header Section -->
+
+
+
+
+
+
+
+  <div class="header-flex">
+    <!-- Left Image -->
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSGHokJfn-m8UZhlNl6DJq6ZDXsQ57pyl6U6w&s" alt="charusatimg">
+
+    <!-- Center Title -->
+    <div class="header-title">
+      <h1>🎓 Welcome to the Student Portal</h1>
+    </div>
+  </div>
+
+  <!-- Navigation Bar -->
+  <div class="navbar">
+    <div class="nav-links">
+      <a href="E-library.html">E-library</a>
+      <a href="profile.html">Profile</a>
+      <a href="cource.html">Courses</a>
+      <a href="assignments.html">Assignments</a>
+      <a href="results.html">Results</a>
+      <a href="fee_recipt.html">Fees Receipt</a>
+      <a href="aboutus.html">About Us</a>
+      <a href="feedback.html">Feedback</a>
+      <a href="notice.html">Notice</a>
+      <a href="councelling.html">Counselling Detail</a>
+    </div>
+  </div>
+
+  <hr><hr>
+
+  <!-- Main Banner Image -->
+  <img src="https://charusat.online/images/4-home/why.webp" alt="logo">
+
+  <!-- Footer -->
+  <footer>
+    <center>
+      © 2025 Student Portal
+    </center>
+  </footer>
+
+</body>
+</html>

@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Student Portal - Sign Up</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #ffffff;
+      color: #333;
+    }
+
+    header {
+      background-color: rgb(49, 152, 231);
+      color: white;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 15px 20px;
+    }
+
+    .header-title {
+      font-size: 24px;
+      font-weight: bold;
+    }
+
+    
+
+    .sub-title {
+      text-align: center;
+      font-size: 20px;
+      padding: 10px;
+    }
+
+    .form-container {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 30px 10px;
+    }
+
+    fieldset {
+      width: 100%;
+      max-width: 400px;
+      padding: 25px;
+      border-radius: 10px;
+      border: 2px solid rgb(49, 152, 231);
+      background-color: #f9f9f9;
+      box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    }
+
+    legend {
+      font-size: 22px;
+      color: rgb(49, 152, 231);
+      font-weight: bold;
+    }
+
+    form label {
+      font-weight: bold;
+      display: block;
+      margin-top: 15px;
+    }
+
+    input[type="text"],
+    input[type="email"] {
+      width: 100%;
+      padding: 8px;
+      margin-top: 5px;
+      border-radius: 4px;
+      border: 1px solid #ccc;
+    }
+
+    .gender-options {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      margin-top: 5px;
+    }
+
+    .gender-options label {
+      font-weight: normal;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    input[type="radio"] {
+      margin: 0;
+    }
+
+    button {
+      width: 100%;
+      margin-top: 20px;
+      padding: 10px;
+      background-color: rgb(49, 152, 231);
+      color: white;
+      font-size: 16px;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background-color: rgb(30, 122, 196);
+    }
+
+    footer {
+      display: grid;
+      place-items: center;
+      background-color: rgb(49, 152, 231);
+      color: white;
+      padding: 10px;
+      margin-top: 50px;
+    }
+
+    @media (max-width: 600px) {
+      .header-title {
+        font-size: 18px;
+      }
+
+      legend {
+        font-size: 18px;
+      }
+
+      input, button {
+        font-size: 15px;
+      }
+
+      .home-btn {
+        font-size: 13px;
+        padding: 5px 10px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <div class="header-title">🎓 Welcome To Student Portal</div>
+
+  </header>
+
+  <div class="sub-title">
+    <h2>Don't have an account?</h2>
+  </div>
+
+  <div class="form-container">
+    <fieldset>
+      <legend>Sign Up</legend>
+      <form action="home.html">
+
+        <label>Full Name:</label>
+        <input type="text" name="fullname" required>
+
+        <label>Last Name:</label>
+        <input type="text" name="lastname" required>
+
+        <label>Email:</label>
+        <input type="email" name="email" required>
+
+        <label>Gender:</label>
+        <div class="gender-options">
+          <label><input type="radio" name="gender" value="Male"> Male</label>
+          <label><input type="radio" name="gender" value="Female"> Female</label>
+          <label><input type="radio" name="gender" value="Other"> Other</label>
+        </div>
+
+      <button onclick="document.location = 'homepage.html'">Sign up</button><br><br>
+
+      </form>
+    </fieldset>
+  </div>
+
+  <footer>
+    © 2025 Student Portal
+  </footer>
+
+</body>
+</html>
